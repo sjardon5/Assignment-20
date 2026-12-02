@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Employee table</title>
+    <title>Employee Table</title>
     <link rel="stylesheet" href="table.css">
 </head>
 <body>
@@ -11,6 +11,7 @@
     <caption>Employee Table</caption>
     <thead>
         <tr>
+            <th scope="col">Department</th>
             <th scope="col">Name</th>
             <th scope="col">E-mail</th>
             <th scope="col">Years of Service</th>
@@ -18,6 +19,7 @@
     </thead>
     <tbody>
         <tr>
+            <td rowspan="3">Editorial</td>
             <td data-label="Name">Joel Murach</td>
             <td data-label="E-mail">joelmurach@yahoo.com</td>
             <td data-label="Years of Service">22</td>
@@ -33,6 +35,7 @@
             <td data-label="Years of Service">4</td>
         </tr>
         <tr>
+            <td rowspan="2">Marketing</td>
             <td data-label="Name">Judy Taylor</td>
             <td data-label="E-mail">judy@murach.com</td>
             <td data-label="Years of Service">39</td>
@@ -43,6 +46,7 @@
             <td data-label="Years of Service">10</td>
         </tr>
         <tr>
+            <td rowspan="2">Customer Service</td>
             <td data-label="Name">Kelly Slivkoff</td>
             <td data-label="E-mail">kelly@murach.com</td>
             <td data-label="Years of Service">25</td>
@@ -53,6 +57,12 @@
             <td data-label="Years of Service">1</td>
         </tr>
     </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="3">Total Years of Service</td>
+            <td>135</td>
+        </tr>
+    </tfoot>
 </table>
 </body>
 </html>

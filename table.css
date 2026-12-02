@@ -3,42 +3,68 @@
 }
 
 body {
-    width: 80%;
-    margin: 1em auto;
+    width: 75%;
+    max-width: 1100px;
+    margin: 0 auto;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 100%;
 }
 
 table {
     width: 100%;
-    border: 1px solid black;
+    border: 3px solid #5c5c5c;
     border-collapse: collapse;
+    margin-top: 0.25em;
 }
 
 caption {
-    padding: 0.5em;
-    font-size: 1.25em;
+    padding: 0.25em 0 0.35em;
+    font-size: 1.55em;
     font-weight: bold;
-    text-align: left;
+    text-align: center;
 }
 
 th,
 td {
-    padding: 0.35em 1em 0.35em 0.5em;
-    border: 1px solid black;
-    text-align: left;
+    border: 1px solid #777;
+    padding: 0.35em 0.55em;
     vertical-align: middle;
 }
 
-thead {
-    background-color: lightgreen;
+th {
+    background-color: #76df6e;
+    font-weight: bold;
+    text-align: center;
+}
+
+th:first-child {
+    text-align: left;
 }
 
 tbody tr:nth-child(even) td {
-    background-color: lightgrey;
+    background-color: #dcdcdc;
 }
 
-tbody td:last-child {
+tbody td:first-child {
+    background-color: #e4e4e4;
+    font-weight: bold;
+}
+
+td:last-child {
+    text-align: right;
+}
+
+tfoot td {
+    background-color: #8fe18d;
+    font-weight: bold;
+    text-align: center;
+}
+
+tfoot td:first-child {
+    text-align: right;
+}
+
+tfoot td:last-child {
     text-align: right;
 }
 
