@@ -1,0 +1,18 @@
+*{
+    box-sizing: border-box
+}
+
+/* hide header and first 2 cells of a footer */
+thead { display:none; }
+tfoot th, tfoot td:nth-pf-type(1) { display: none;}
+
+/* style first data cell like a header */
+tbody td:first-child {
+    font-weight: bold;
+    background-color: lightgreen;
+}
+
+/*turn off borders that are no longer needed */
+table { border: none; }
+tbody td {border-bottom: none;}
+
