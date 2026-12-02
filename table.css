@@ -71,6 +71,7 @@ tfoot td:last-child {
 @media screen and (max-width: 639px) {
     body {
         width: 95%;
+        margin: 0 auto;
     }
 
     table,
@@ -86,38 +87,79 @@ tfoot td:last-child {
     }
 
     table {
-        border: none;
-    }
-
-    caption {
-        text-align: center;
+        border: 3px solid #5c5c5c;
+        border-collapse: collapse;
     }
 
     tbody tr {
-        margin-bottom: 1em;
-        border: 1px solid black;
+        border: 0;
     }
 
     tbody td {
         border: none;
-        border-bottom: 1px solid #ccc;
+        border-left: 1px solid #777;
+        border-right: 1px solid #777;
+        border-bottom: 1px solid #777;
         text-align: left;
+        padding: 0.32em 0.55em;
     }
 
-    tbody td:last-child {
-        border-bottom: none;
-        text-align: left;
+    tbody td:first-child[rowspan] {
+        background-color: #76df6e;
+        font-weight: bold;
+        border: 1px solid #777;
+    }
+
+    tbody td:first-child:not([rowspan]) {
+        background-color: #fff;
     }
 
     tbody td::before {
-        display: block;
-        margin-bottom: 0.2em;
-        font-weight: bold;
         content: attr(data-label);
+        display: inline;
     }
 
-    tbody td:first-child {
-        background-color: lightgreen;
-        font-weight: bold;
+    tbody td[data-label="Name"]::before,
+    tbody td[data-label="E-mail"]::before {
+        display: block;
+        font-weight: normal;
+    }
+
+    tbody td[data-label="Name"] {
+        font-weight: normal;
+    }
+
+    tbody td[data-label="Years of Service"] {
+        text-align: left;
+    }
+
+    tbody td[data-label="Years of Service"]::before {
+        display: inline;
+        margin-right: 0.25em;
+        font-weight: normal;
+    }
+
+    tfoot,
+    tfoot tr,
+    tfoot td {
+        display: block;
+        width: 100%;
+    }
+
+    tfoot td {
+        border: 1px solid #777;
+        background-color: #76df6e;
+        text-align: left;
+        padding: 0.32em 0.55em;
+    }
+
+    tfoot td:last-child {
+        text-align: left;
+        float: right;
+        width: auto;
+        border: 0;
+        margin-top: -1.55em;
+        margin-right: 0.55em;
+        padding: 0;
     }
 }
